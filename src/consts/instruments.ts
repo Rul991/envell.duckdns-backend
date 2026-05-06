@@ -1,0 +1,1 @@
+export const MIN_INSTRUMENTS_FOR_CACHE = 2
